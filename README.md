@@ -4,7 +4,7 @@
 
 *A browser-based 3D multiplayer hamster-raising platform. Every model, texture, song and sound effect is generated procedurally in code with Three.js and the Web Audio API.*
 
-**▶ 線上 Demo：** https://你的帳號.github.io/hamster-village/
+**▶ 線上 Demo：** https://phyllis9898.github.io/My-Hamster-Village/
 （單機版，打開就能玩，不用註冊）
 
 ![籠子](cage.jpg)
